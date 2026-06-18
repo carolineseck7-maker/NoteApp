@@ -1,0 +1,6 @@
+@echo off
+echo Démarrage d'Ollama...
+start "" "ollama" serve
+timeout /t 3 /nobreak > nul
+echo Ouverture de l'application...
+start "" "http://localhost/mon_app_cours/index.php"
